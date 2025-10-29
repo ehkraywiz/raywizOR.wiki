@@ -5,6 +5,9 @@ Det viktigste å vite: en attributt / felt skal bare inneholde ett eneste datapu
 
 Du kan ha en attribut som array, men du får ikke brukt det til å sammenlikne noe. (Igjen, tenk at en attribut skal bare representere én verdi)
 
+**Ordliste**
+* Attribut og Felt er det samme bare backend-navnet og frontend-navnet.
+
 
 ## Eksempel
 ```java
@@ -31,10 +34,10 @@ public class RayWizStatisticsAsset extends Asset<RayWizStatisticsAsset> {
 
 `RayWizStatisticsAsset extends Asset<RayWizStatisticsAsset>` Må ha samme navn som filnavn, legg merke til at den extender seg selv, også viktig.
 
-`AssetDescriptor<>` er objektet som OR grensesnittet (web) bruker til ikon og farge til det nye assettet. [Her](https://pictogrammers.com/library/mdi/category/cellphone-phone/) finner du navnene på ikoner du kan bruke. Farge er bare hexkode. Legg også merke til at den referer til sin egen klasse. Det må følge med.
+`AssetDescriptor<>` er objektet som OR grensesnittet (web) bruker til ikon og farge til det nye assettet. Navnet på Assettet kommer fra klassenavnet, og følger reglene nevnt under. [Her](https://pictogrammers.com/library/mdi/category/cellphone-phone/) finner du koder for ikoner du kan bruke. Farge er bare hexkode. Legg også merke til at den referer til sin egen klasse på slutten. Det må følge med.
 
 
-`psf AttributeDescriptor<>` definerer feltene assettet har. Du kan ha så mange du vil. Her setter du (navn, Valuetype, MetaItems[]...);
+`psf AttributeDescriptor<>` definerer feltene assettet har. Du kan ha så mange du vil. Her setter du (navn, Valuetype, MetaItems[]...); NB: Navnet på feltet blir defineret av første parameter i `AttributeDescriptor<>("DetteBlirNavnet", ...)` og IKKE av variabelnavnet. Variabelnavnet har ingen funksjon så vidt jeg vet...
 
 ## For your information
 
