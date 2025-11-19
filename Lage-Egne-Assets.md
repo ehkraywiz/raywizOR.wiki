@@ -60,3 +60,8 @@ Jeg ville bare holdt meg til disse (KISS).
 Metaitems er f.eks. AgentLink, "Store Datapoints", Rule State. Hvorav de to siste er de viktigste for å lagre datapunktene og bruke Rules på feltet. 
 
 Dette må gjøres på hver eneste AttributeDescriptor<>!
+
+## Migrering
+Hvis du har lagt til en ny attributedescriptor på en asset så er det lurt å legge den til på alle nåværende assets.
+
+F.eks. la oss si vi har lagt til en ny attributt som heter Tidstempel, og fjernet Temperatur på LidarAsset. Da går du inn på openremote -> Enheter -> Asset av typen du endret -> Modify. Der vil du se at attributten som ble fjernet i kildekoden (temperatur i dette eksempelet) har en "slett" knapp, men vit attributtet må strengt talt ikke slettes. **Du må legge til de nye attributtene for å kunne lagre assettet**. Trykk på "Add Attribute" nederst på modify-siden, trykk på feltet hvor det står Custom Attribute og i dropdown-menyen, velg den nye attributten du definerte i kildekoden.
